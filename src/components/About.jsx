@@ -1,6 +1,6 @@
 import React from 'react'
 import "./style.css"
-import bg from '../assets/bg.png'
+// import bg from '../assets/bg.png'
 
 function About() {
   return (
