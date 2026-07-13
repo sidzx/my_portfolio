@@ -6,7 +6,7 @@ function About() {
   return (
 
 <>
-<div id="about" className='g-0'>
+<section id="about" className='g-0 py-5'>
   <h2
   className=''
   style={{
@@ -29,7 +29,7 @@ function About() {
   </p>
   
 
-</div>
+</section>
 </>
   
   )

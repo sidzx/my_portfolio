@@ -79,6 +79,10 @@ Nav.link{
 @keyframes heroProfileEnter {
     from {
         opacity: 0;
+html {
+    scroll-behavior: smooth;
+}
+
         transform: translateY(48px) scale(0.94);
     }
 

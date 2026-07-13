@@ -12,6 +12,7 @@ import express from "../assets/express.png"
 import mongodb from "../assets/mongodb.png"
 import aws from "../assets/aws.png"
 import github from "../assets/github.png"
+import About from './About'
 
 const skills = [
     [react, '200px'], [angular, '250px'], [bootsrap, '270px'], [javascript, '250px'], [python, '180px'],
@@ -27,7 +28,7 @@ function SectionLabel({ children }) {
 
 function Home() {
     return <>
-        <section style={{ height: '90dvh', backgroundColor: '#f5d7d3' }}>
+        <section id='home' style={{ height: '90dvh', backgroundColor: '#f5d7d3' }}>
             <div className='text-center d-flex flex-column justify-content-center align-items-center' style={{ zIndex: 1, position: 'relative', alignItems: 'center' }}>
                 <span className='mt-4 p-0'>
                     <span style={{ fontSize: '35px', fontFamily: 'Dancing Script', fontWeight: 600, lineHeight: 1 }}>
@@ -43,6 +44,8 @@ function Home() {
                 </div>
             </div>
         </section>
+
+        <About />
 
         <section className='p-3'>
             <SectionLabel>What do I really do?</SectionLabel>

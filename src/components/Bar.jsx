@@ -23,7 +23,7 @@ function Bar() {
                             color:"black"
                     
                         }}  
-                    href="#home">Sidharth P V</Navbar.Brand>
+                    href="/#home">Sidharth P V</Navbar.Brand>
                 <Navbar.Toggle className='hamburger' aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav" className='text-center'
                 style={{
@@ -33,7 +33,7 @@ function Bar() {
                 >
 
                     <Nav className="ms-auto ">
-                        <Nav.Link className='link1' href="/"
+                        <Nav.Link className='link1' href="/#home"
                         style={{
                             fontSize:"30px",
                             color:"black",
@@ -44,7 +44,7 @@ function Bar() {
                             fontSize:"30px",
                              color:"black"
                         }} 
-                        className='link1' href="/about">About</Nav.Link>
+                        className='link1' href="/#about">About</Nav.Link>
                         <Nav.Link  className='link1'href="/project"
                          style={{
                             fontSize:"30px",
